@@ -1,0 +1,168 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    /* margin: 20px; */
+    background-color: #d0e0f2;
+}
+
+
+nav {
+    font-family: "Chango", sans-serif;
+    background-color: #ffffff;
+    color: #423A39;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+}
+
+.nav img {
+    width: 200px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+.container-nav {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 30px;
+}
+
+.dropdown {
+    position: relative;
+    /* position: absolute; */
+    z-index: 1001;
+}
+
+.dropbutton {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    font-family: "Chango", sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;
+    color: #423A39;
+}
+
+.dropdown-content {
+    padding: 8px;
+    display: none;
+    position: absolute;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    color: #99826D;
+    display: block;
+    line-height: 30px;
+}
+
+.dropdown-content a:hover,
+.dropdown-content a:focus {
+    background-color: #FBEDD6;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
+/* #aboutme-section {
+  scroll-margin-top: 80px;
+} */
+
+.aboutme-nav {
+    font-family: "Chango", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #423A39;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 20px;
+    padding-top: 40px;
+}
+
+h2,p {
+    font-family: "McLaren", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    max-width: auto;
+}
+
+h2 {
+    font-size: 2.2rem;
+}
+
+p {
+    font-size: 0.8rem;
+}
+
+footer {
+    background-color: #FF7C8E;
+    padding-left: 20px;
+    padding-top: 10px;
+    /* padding-bottom: 5px; */
+}
+
+.footercontent {
+    display: flex;
+    justify-content: center;
+}
+
+/* .footerc {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 10px;
+} */
+
+.footer-content {
+    color: aliceblue;
+    font-size: 1.2rem;
+    align-items: baseline;
+}
+
+.footerimg {
+    /* display: flex;
+    justify-content: center;
+    margin: auto; */
+    width: 350px;
+    padding-top: 20px;
+}
+
+/* .foorterimg img {
+    width: 100px;
+} */
+
+/* .container-social {
+    display: flex;
+    justify-content: center; */
+    /* padding-top: 10px;
+} */
+
+/* .social {
+    margin-top: 10px;
+} */
+
+.social img {
+    width: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
